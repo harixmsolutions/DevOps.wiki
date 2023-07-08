@@ -18,3 +18,5 @@ nvm:node version manager for selecting a desire verion,while npm is the node pac
 apt install nodejs -y, apt-get update; command -v npm (verbose)
 
 vscode running mode of anible: if green (nothing was installed to exsiting), if not green (addiition/modification wa done)
+
+ssh root@x.x.x.x pm2 status (to see the status of the server if up or not)
