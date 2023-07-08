@@ -9,10 +9,12 @@ Ansible CMOT use-cases:
 
 PM2 is a production process manager for Node.js applications with a built-in load balancer. It allows you to keep applications alive forever, to reload them without downtime and to facilitate common system admin tasks.
 
-Starting an application in production mode is as easy as:
+Starting an application in production mode is as easy as: can also be used to start and stop pythin
 
 npm -v
 
 nvm:node version manager for selecting a desire verion,while npm is the node package manager that is not version selective
 
 apt install nodejs -y, apt-get update; command -v npm (verbose)
+
+vscode running mode of anible: if green (nothing was installed to exsiting), if not green (addiition/modification wa done)
