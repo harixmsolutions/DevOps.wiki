@@ -15,4 +15,4 @@ npm -v
 
 nvm:node version manager for selecting a desire verion,while npm is the node package manager that is not version selective
 
-apt install nodejs, apt-get update;
+apt install nodejs -y, apt-get update;
