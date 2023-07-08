@@ -14,3 +14,5 @@ Starting an application in production mode is as easy as:
 npm -v
 
 nvm:node version manager for selecting a desire verion,while npm is the node package manager that is not version selective
+
+apt install nodejs, apt-get update;
