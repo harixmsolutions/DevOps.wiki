@@ -1,5 +1,7 @@
 Welcome to the DevOps wiki!
 
+1. daily cybersecurity/performance: **"sfc /scannow" **: (Powershell-admin) - Windows Resource Protection did not find any integrity violations, **"disk cleanup"** - system, memory and cache optimization, **"chkdsk"** : (cmd - admin) - Examining basic file system structure>(File record verification>Orphan file record recovery>Bad file record checking>Reparse point and Object ID verification>Security descriptor verification>Data attribute verification>USN journal verification>Windows has scanned the file system and found no problems, **"Defrag.exe"** - analyze and optimize drives for better efficiency by solving fragmentation issues.
+
 Ansible CMOT use-cases:
 1. adhoc command ansiblecmd.txt, inventory.txt,playbook.yaml,index.html for default nginx content modification,cleanup.yaml
 
