@@ -3,12 +3,13 @@ Welcome to the DevOps wiki!
 1. daily cybersecurity/performance: **"sfc /scannow" **: (Powershell-admin) - Windows Resource Protection did not find any integrity violations, **"disk cleanup"** - system, memory and cache optimization, **"chkdsk"** : (cmd - admin) - Examining basic file system structure>(File record verification>Orphan file record recovery>Bad file record checking>Reparse point and Object ID verification>Security descriptor verification>Data attribute verification>USN journal verification>Windows has scanned the file system and found no problems, **"Defrag.exe"** - analyze and optimize drives for better efficiency by solving fragmentation issues.
 
 Ansible CMOT use-cases:
+**Use case 1: Use of Ansible as Load balancer to serve as 1st traffic hit before splitting d traffic between 2 web servers**. 
 1. adhoc command ansiblecmd.txt, inventory.txt,playbook.yaml,index.html for default nginx content modification,cleanup.yaml
 
 1. adhoc-1task commands -m (module script), apt script for packages, cron script for cron jobs, file scripts for file, bash script for bash files, (file=ansible commands.txt) all executed on server (digital ocean - linux hosting, aws -ec2,azure-Azure VM,gcp - GCE (Compute instances) from local machine thru SSH port 22 configuration and nginx single/multi installation from local machine as master/control node/plane since hosting the ansible installation - pip install ansible cmd to install control plane.
 2. Ansible Inventory: location for all group of servers as variable that is callable/translatable iptohostname and allow remote changes with different server contents to multi servers (file=inventory.txt)
 
-
+**Use-case 2: use of Ansible to implement role (4 directory>4main.yamls=4roles) and nodejs for deployment of web app in a webserver using npm, nvm and pm2 (for production process management  autostart&live forever of nodejs) **
 PM2 is a production process manager for Node.js applications with a built-in load balancer. It allows you to keep applications alive forever, to reload them without downtime and to facilitate common system admin tasks.
 
 Starting an application in production mode is as easy as: can also be used to start and stop pythin
