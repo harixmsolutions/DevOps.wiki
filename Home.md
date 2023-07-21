@@ -12,13 +12,15 @@ Ansible Configuration management and orchestration of output from Terraform use-
 **Use-case 2: use of Ansible to implement role (4 directory>4main.yamls=4roles) and nodejs for deployment of web app in a webserver using npm, nvm and pm2 (for production process management  autostart&live forever of nodejs) **
 PM2 is a production process manager for Node.js applications with a built-in load balancer. It allows you to keep applications alive forever, to reload them without downtime and to facilitate common system admin tasks.
 
-Starting an application in production mode is as easy as: can also be used to start and stop pythin
+Starting an application in production mode is as easy as: can also be used to start and stop python
 
-npm -v
+("npm -v": version check), apt install nodejs -y, apt-get update; command -v npm (verbose) ; ("python --version": version check) Npm and pip to package and install dependencies javascripts (NodeJS, react etc) and Python respectively
+
+,  to affirm version of npm and python respectively
 
 nvm:node version manager for selecting a desire verion,while npm is the node package manager that is not version selective, to install dependencies
 
-apt install nodejs -y, apt-get update; command -v npm (verbose)
+
 
 vscode running mode of anible: if green (nothing was installed to exsiting), if not green (addiition/modification wa done)
 
