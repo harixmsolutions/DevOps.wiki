@@ -39,9 +39,11 @@ Observability using Prometheus for metrics scraping and its scraped outputs from
 
 Deployment: blue/green and canary, its a release process, to direct traffic using load balancer or DNS to implement blue/green deployment, canary strategy to gradually rolling out codes to some sets users/servers of a set of regions, before another regions.
 
-k8s: container orchestration and mgt tools to manage clusters (set of containers=running instance of built docker image) and in the environ we do not call docker images anymore but pods, which is smallest unit of containers, k8s stage is gotten to when we start using kubectl commands, while docker compose can be used to achieve k8s also, but docker compose is when we start using compose commands, while docker stage is when we are using docker file,docker build -t, docker run, docker hub etc.
+k8s: container orchestration and mgt tools to manage clusters (set of containers=running instance of built docker image) and in the environ we do not call docker images anymore but pods, which is smallest unit of containers, k8s services: services,etcd etc, k8s stage is gotten to when we start using kubectl commands, while docker compose can be used to achieve k8s also, but docker compose is when we start using compose commands, while docker stage is when we are using docker file,docker build -t, docker run, docker hub etc.
 
  Secret managment: achieve using github secrets if dealing with cicd pipeline with github actions (github actions>settings>environment variables>{{user name= secret>password = secrets}}>save and used in github action codes in secret and non-exposed or plain text nor hardcoded. AWS secret Managers can also be used similar to the github action explanation or using Hashicorp vaults: when trying to implement Iac across multi cloud infra provisioning etc.
+
+containervsVM:oracle virtualbox=hyperv: used to create VMs, 3 VMs =3 OS, 100 containers 1same linux kernel. 
 
 to get startup fundings: Y combinator, startup directory>year 2022-2024, check hiring, check founder and cold mail the ceo for work for free, intern or junior devops for 2months, follow the money and funding.
 2. Techstars
