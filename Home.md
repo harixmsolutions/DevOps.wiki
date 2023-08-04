@@ -44,6 +44,8 @@ k8s: container orchestration and mgt tools to manage clusters (set of containers
  Secret managment: achieve using github secrets if dealing with cicd pipeline with github actions (github actions>settings>environment variables>{{user name= secret>password = secrets}}>save and used in github action codes in secret and non-exposed or plain text nor hardcoded. AWS secret Managers can also be used similar to the github action explanation or using Hashicorp vaults: when trying to implement Iac across multi cloud infra provisioning etc.
 
 containervsVM:oracle virtualbox=hyperv: used to create VMs, 3 VMs =3 OS, 100 containers 1same linux kernel. 
+whats CICD: CInt:code to 1 single repo, CDel:auto: get to production straight, Cdep:need manual approval e.g. serviceNow(SNOW) before it gets to production, etc
+GitVSSVN: Git used distributed - many repos differently for all developers, cloud-based, SVN: is centralized only one repo for all developers
 
 to get startup fundings: Y combinator, startup directory>year 2022-2024, check hiring, check founder and cold mail the ceo for work for free, intern or junior devops for 2months, follow the money and funding.
 2. Techstars
