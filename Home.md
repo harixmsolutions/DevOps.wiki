@@ -47,6 +47,7 @@ containervsVM:oracle virtualbox=hyperv: used to create VMs, 3 VMs =3 OS, 100 con
 whats CICD: CInt:code to 1 single repo, CDel:auto: get to production straight, Cdep:need manual approval e.g. serviceNow(SNOW) before it gets to production, etc
 GitVSSVN: Git used distributed - many repos differently for all developers, cloud-based, SVN: is centralized only one repo for all developers
 popular Iac tools: terraform,ansible,cloudformation,ARM/xxxxx, google template
+what is devops and its core principles=CICD,automation,collaboration,synery,faster producton to mkt,bottleneck elimination.
 
 to get startup fundings: Y combinator, startup directory>year 2022-2024, check hiring, check founder and cold mail the ceo for work for free, intern or junior devops for 2months, follow the money and funding.
 2. Techstars
