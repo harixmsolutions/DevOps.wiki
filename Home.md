@@ -46,6 +46,7 @@ k8s: container orchestration and mgt tools to manage clusters (set of containers
 containervsVM:oracle virtualbox=hyperv: used to create VMs, 3 VMs =3 OS, 100 containers 1same linux kernel. 
 whats CICD: CInt:code to 1 single repo, CDel:auto: get to production straight, Cdep:need manual approval e.g. serviceNow(SNOW) before it gets to production, etc
 GitVSSVN: Git used distributed - many repos differently for all developers, cloud-based, SVN: is centralized only one repo for all developers
+popular Iac tools: terraform,ansible,cloudformation,ARM/xxxxx, google template
 
 to get startup fundings: Y combinator, startup directory>year 2022-2024, check hiring, check founder and cold mail the ceo for work for free, intern or junior devops for 2months, follow the money and funding.
 2. Techstars
