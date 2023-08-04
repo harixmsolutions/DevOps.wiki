@@ -45,4 +45,4 @@ k8s: container orchestration and mgt tools to manage clusters (set of containers
 
 to get startup fundings: Y combinator, startup directory>year 2022-2024, check hiring, check founder and cold mail the ceo for work for free, intern or junior devops for 2months, follow the money and funding.
 2. Techstars
-3. linkedin: YC search
+3. linkedin: YC search>click people>message all co-founders
