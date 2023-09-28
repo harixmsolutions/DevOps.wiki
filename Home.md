@@ -53,3 +53,11 @@ to get startup fundings: Y combinator, startup directory>year 2022-2024, check h
 2. Techstars
 3. linkedin: YC/Techstars search>click people>message all co-founders
 4. talentql
+
+Dpof ral-life project:
+1. successful registration of domain name on AWS route53 with creation of Name server and Start of Authority (DNS Record) for hosting.
+2. installation in Linux ubuntu 20.04.5 LTS of Let's Encrypt tool - certbot for SSL of the registered AWS route 53 domain name 
+2a. sudo apt-get update>sudo apt-get install software-properties-common>sudo add-apt-repository ppa:certbot/certbot>sudo apt-get update>
+sudo apt-get install python-certbot-nginx (deprecated) now sudo apt-get install python3-certbot-nginx
+3. Terraform Infrastructure as Code infra definition for auto config and deployment on AWS (ongoing)
+
